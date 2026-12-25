@@ -1,0 +1,2 @@
+# bug-report
+FOR EAGLERCRAFT BUG REPORTS
